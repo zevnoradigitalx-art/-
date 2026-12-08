@@ -5,8 +5,8 @@ echo "=== Building EyeCare 20:20 Web Bundle ==="
 npm install
 npm run build
 
-echo "=== Installing Capacitor Android ==="
-npm install @capacitor/core @capacitor/cli @capacitor/android
+echo "=== Installing Capacitor 7 Android ==="
+npm install --no-save @capacitor/core@7 @capacitor/cli@7 @capacitor/android@7
 
 if [ ! -d "android" ]; then
   npx cap add android
@@ -16,7 +16,7 @@ npx cap sync android
 echo "=== Compiling Real Android Debug APK ==="
 cd android
 chmod +x gradlew
-./gradlew assembleDebug
+./gradlew assembleDebug --no-daemon
 cd ..
 
 APK_SRC="android/app/build/outputs/apk/debug/app-debug.apk"

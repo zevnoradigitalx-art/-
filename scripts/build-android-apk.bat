@@ -5,8 +5,8 @@ echo === Building EyeCare 20:20 Web Bundle ===
 call npm install || exit /b 1
 call npm run build || exit /b 1
 
-echo === Installing Capacitor Android ===
-call npm install @capacitor/core @capacitor/cli @capacitor/android || exit /b 1
+echo === Installing Capacitor 7 Android ===
+call npm install --no-save @capacitor/core@7 @capacitor/cli@7 @capacitor/android@7 || exit /b 1
 
 if not exist "android" (
   call npx cap add android || exit /b 1
@@ -15,7 +15,7 @@ call npx cap sync android || exit /b 1
 
 echo === Compiling Real Android Debug APK ===
 cd android
-call gradlew.bat assembleDebug || exit /b 1
+call gradlew.bat assembleDebug --no-daemon || exit /b 1
 cd ..
 
 set APK_SRC=android\app\build\outputs\apk\debug\app-debug.apk

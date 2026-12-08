@@ -20,7 +20,7 @@ Because this AI Studio web workspace does not include Java/Android SDK compilers
 
 ## Option 2: Build Real APK on Your Computer
 
-Requirements: **Node.js 18+**, **Java JDK 17+**, and **Android Studio / Android SDK**.
+Requirements: **Node.js 20+**, **Java JDK 21**, and **Android Studio / Android SDK (API 35)**.
 
 - **Windows:** Double-click or run `scripts\build-android-apk.bat`
 - **macOS / Linux:** Run `bash scripts/build-android-apk.sh`
