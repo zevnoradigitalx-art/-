@@ -1,0 +1,6 @@
+{
+  "name": "EyeCare 20:20",
+  "description": "Smart eye care, screen time, and study tracker PWA with 20-20-20 focus and rest cycles, local IndexedDB analytics, voice cues, and sound alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E3A8A" />
+      <stop offset="55%" stop-color="#2563EB" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+    <linearGradient id="ring" x1="116" y1="116" x2="396" y2="396" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#A7F3D0" stop-opacity="0.95" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)" />
+  <circle cx="256" cy="256" r="154" stroke="rgba(255,255,255,0.2)" stroke-width="18" />
+  <circle cx="256" cy="256" r="154" stroke="url(#ring)" stroke-width="18" stroke-linecap="round" stroke-dasharray="760 968" transform="rotate(-90 256 256)" />
+  <path d="M132 256C162 198 206 172 256 172C306 172 350 198 380 256C350 314 306 340 256 340C206 340 162 314 132 256Z" stroke="#FFFFFF" stroke-width="18" stroke-linejoin="round" />
+  <circle cx="256" cy="256" r="44" fill="#FFFFFF" />
+  <circle cx="256" cy="256" r="20" fill="#1D4ED8" />
+  <circle cx="268" cy="244" r="7" fill="#FFFFFF" />
+</svg>
