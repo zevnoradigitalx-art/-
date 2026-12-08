@@ -78,7 +78,11 @@ jobs:
 
       - name: Install dependencies and build web app
         run: |
-          npm install
+          if [ -f "package-lock.json" ]; then
+            npm ci
+          else
+            npm install
+          fi
           npm run build
 
       - name: Add Capacitor Android platform and sync web assets
